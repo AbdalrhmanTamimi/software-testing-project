@@ -4,13 +4,11 @@ Complete this log only for material AI assistance that influenced assessed code,
 
 | Date | Tool | Purpose and prompt summary | Files or sections affected | How the output was checked | Decision |
 |---|---|---|---|---|---|
-|  |  |  |  |  | Accepted / Modified / Rejected |
+|  |ChatGpt  |Assistance with understanding TDD, designing test cases, input space modeling, pair-wise testing, and report documentation.  |BookingManagerTest.java, TDD Evidence, Input Space Model, Pair-Wise Test Set, and project report.  |The team reviewed the suggestions, compared them with the project requirements, and checked the related tests and expected results.|Modified|
+
 
 ## Student responsibility
 
-For every retained output, confirm that the team:
+The team is responsible for all submitted work. All AI-assisted content was reviewed and checked against the project requirements. The team must independently verify test results and be able to explain and modify the submitted code.
 
-- checked it against the project requirements;
-- executed and reviewed affected tests;
-- verified expected results independently; and
-- can explain and modify the submitted work.
+

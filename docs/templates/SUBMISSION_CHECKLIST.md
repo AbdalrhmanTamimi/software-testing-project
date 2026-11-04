@@ -2,9 +2,9 @@
 
 ## Repository and tests
 
-- [ ] The required milestone work is complete.
-- [ ] Every team member has meaningful commits under their own account.
-- [ ] `mvn clean test` succeeds from the command line.
+- [yes ] The required milestone work is complete.
+- [yes] Every team member has meaningful commits under their own account.
+- [yes ] `mvn clean test` succeeds from the command line.
 - [ ] The final commit has been pushed to GitHub.
 - [ ] The final commit hash is recorded in the manifest and report.
 - [ ] No credentials, tokens, personal data, build output, or unrelated files are included.
