@@ -58,22 +58,30 @@ public class BookingManager {
 
         // Calculate total amount
 
-        long totalAmount = (long) request.getTicketQuantity()*
+        int totalAmount;
 
-        request.getPricePerTicketInCents();
+        try {
 
+            totalAmount = Math.multiplyExact(
 
-        if (totalAmount > Integer.MAX_VALUE) {
+                    request.getTicketQuantity(),
+
+                    request.getPricePerTicketInCents()
+
+            );
+
+        } catch (ArithmeticException e) {
 
             throw new IllegalArgumentException("Total amount is too large");
 
         }
 
+
         // Process payment
 
         String transactionId =
 
-                paymentGateway.processPayment((int)totalAmount);
+                paymentGateway.processPayment(totalAmount);
 
         if (transactionId == null || transactionId.isBlank()) {
 
@@ -89,7 +97,7 @@ public class BookingManager {
 
                 request.getTicketQuantity(),
 
-                (int)totalAmount,
+                totalAmount,
 
                 transactionId
 
