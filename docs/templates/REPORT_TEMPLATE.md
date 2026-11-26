@@ -7,7 +7,7 @@
 - Group number:
 - Student names and IDs:ABDEL RAHMAN SALIM ALTAMIMI 2333504 \ DINA AKRAM MASHARQAH 2439746 \ SARA MHMOUD ALAQAILEH 2338978
 - Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
-- Final commit hash:8acf522a52b86350547eecb596e308639a410f4c
+- Final commit hash:3c991b5abc6de97d6e6ab09c4f9b8604886ea149
 
 ## 1. System and Test Scope
 
@@ -34,9 +34,9 @@ For at least two behaviors, record the relevant commit hashes and briefly explai
 ### Behavior 1
 
 - Red commit:No separate Red commit was recorded.
-- Green commit: 6b186cc
-- Refactor commit, if applicable:No separate Refactor commit was recorded.
-- Short explanation:A test was written to check if a customer can successfully book tickets. The booking functionality was then implemented, and the test passed. The implementation and test were included in the final project commit.
+- Green commit: 674fc6d
+- Refactor commit, if applicable: 3c991b5
+- Short explanation:A test was added to verify that the system rejects bookings when the total ticket amount exceeds the maximum integer value. The test initially failed when using the original calculation. The implementation was updated using Math.multiplyExact() to detect overflow, and the test passed. The code was then refactored to improve the calculation.
 
 
 ### Behavior 2
@@ -44,7 +44,7 @@ For at least two behaviors, record the relevant commit hashes and briefly explai
 - Red commit:No separate Red commit was recorded.
 - Green commit:6b186cc
 - Refactor commit, if applicable:No separate Refactor commit was recorded.
-- Short explanation:A test was written to check how the system handles payment failures. The implementation was tested to ensure that unsuccessful payments do not result in completed bookings. The test and implementation were included in the final project commit.
+- Short explanation: A test was written to check how the system handles payment failures. The implementation ensures that unsuccessful payments do not result in completed bookings. The test and implementation were included in the project commit.
 
 ## 4. Limitation of Mocking
 
@@ -74,7 +74,7 @@ The blocks cover all possible inputs for each characteristic. Each input belongs
 
 ## 6. Constraints and Infeasible Combinations
 
-DThe booking request must satisfy the following constraints:
+The booking request must satisfy the following constraints:
 
 Customer ID must not be empty or null.
 Ticket quantity must be greater than zero.

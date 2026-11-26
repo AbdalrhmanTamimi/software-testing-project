@@ -1,7 +1,7 @@
 SOFTWARE TESTING PROJECT SUBMISSION MANIFEST
 
 Course: Software Testing (2010031410)
-Milestone: [(1) or 2]
+Milestone: [1]
 Group number:
 
 TEAM MEMBERS
@@ -11,11 +11,11 @@ TEAM MEMBERS
 
 REPOSITORY
 Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
-Final commit hash:8acf522a52b86350547eecb596e308639a410f4c
+Final commit hash:3c991b5abc6de97d6e6ab09c4f9b8604886ea149
 Java version:OpenJDK 21.0.13 (Temurin)
 Maven version:Not confirmed
 Build and test command: mvn clean test
-Test execution result: [(PASS) / FAIL]
+Test execution result: [PASS]
 Number of tests executed:20
 
 AI USE DECLARATION

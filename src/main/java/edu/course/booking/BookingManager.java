@@ -60,6 +60,7 @@ public class BookingManager {
 
         int totalAmount;
 
+
         try {
 
             totalAmount = Math.multiplyExact(
@@ -81,7 +82,7 @@ public class BookingManager {
 
         String transactionId =
 
-                paymentGateway.processPayment(totalAmount);
+                paymentGateway.processPayment( totalAmount);
 
         if (transactionId == null || transactionId.isBlank()) {
 
