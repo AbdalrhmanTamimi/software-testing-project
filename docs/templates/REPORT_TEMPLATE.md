@@ -2,12 +2,12 @@
 
 ## Cover Information
 
-- Course:
-- Milestone:
+- Course:Software Testing
+- Milestone:1
 - Group number:
-- Student names and IDs:
-- Repository URL:
-- Final commit hash:
+- Student names and IDs:ABDEL RAHMAN SALIM ALTAMIMI 2333504 \ DINA AKRAM MASHARQAH 2439746 \ SARA MHMOUD ALAQAILEH 2338978
+- Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
+- Final commit hash:6b186cc077f9ec0d152980c1a77da38e5e71c339
 
 ## 1. System and Test Scope
 
@@ -33,17 +33,18 @@ For at least two behaviors, record the relevant commit hashes and briefly explai
 
 ### Behavior 1
 
-- Red commit:
-- Green commit:
-- Refactor commit, if applicable:
-- Short explanation:
+- Red commit:No separate Red commit was recorded.
+- Green commit: 6b186cc
+- Refactor commit, if applicable:No separate Refactor commit was recorded.
+- Short explanation:A test was written to check if a customer can successfully book tickets. The booking functionality was then implemented, and the test passed. The implementation and test were included in the final project commit.
+
 
 ### Behavior 2
 
-- Red commit:
-- Green commit:
-- Refactor commit, if applicable:
-- Short explanation:
+- Red commit:No separate Red commit was recorded.
+- Green commit:6b186cc
+- Refactor commit, if applicable:No separate Refactor commit was recorded.
+- Short explanation:A test was written to check how the system handles payment failures. The implementation was tested to ensure that unsuccessful payments do not result in completed bookings. The test and implementation were included in the final project commit.
 
 ## 4. Limitation of Mocking
 
@@ -131,19 +132,15 @@ Pair-wise testing does not guarantee that all possible combinations of inputs wi
 
 ## 9. Team Contribution Matrix
 
-Team Member
+ABDEL RAHMAN
 
-Contributions
+Worked on the booking system, core functionality, project setup, running tests, and preparing test evidence
 
-Member 1
+DINA 
 
-Implemented the booking system and core functionality.
+Worked on unit testing using JUnit and reviewing test results.
 
-Member 2
-
-Created and executed unit tests using JUnit.
-
-Member 3
+SARA
 
 Worked on input space modeling, pair-wise testing, and project documentation.
 

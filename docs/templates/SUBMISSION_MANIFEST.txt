@@ -1,32 +1,32 @@
 SOFTWARE TESTING PROJECT SUBMISSION MANIFEST
 
 Course: Software Testing (2010031410)
-Milestone: [1 or 2]
+Milestone: [(1) or 2]
 Group number:
 
 TEAM MEMBERS
-1. Name / Student ID / GitHub username:
-2. Name / Student ID / GitHub username:
-3. Name / Student ID / GitHub username:
+1. ABDEL RAHMAN SALIM ALTAMIMI / 2333504 / GitHub username:AbdalrhmanTamimi
+2. DINA AKRAM MASHARQAH / 2439746 / GitHub username:dinaakram184-ux
+3. SARA MHMOUD ALAQAILEH / 2338978 / GitHub username:Sara-Mahmoud5
 
 REPOSITORY
-Repository URL:
-Final commit hash:
-Java version:
-Maven version:
+Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
+Final commit hash:6b186cc077f9ec0d152980c1a77da30e5e71c339
+Java version:OpenJDK 21.0.13 (Temurin)
+Maven version:Not confirmed
 Build and test command: mvn clean test
-Test execution result: [PASS / FAIL]
-Number of tests executed:
+Test execution result: [(PASS) / FAIL]
+Number of tests executed:20
 
 AI USE DECLARATION
 Select one:
 [ ] No generative AI or coding assistant materially influenced assessed work.
-[ ] Generative AI or coding assistants materially influenced assessed work, and the AI Use Log is included in the report appendix.
+[✓] Generative AI or coding assistants materially influenced assessed work, and the AI Use Log is included in the report appendix.
 
 We confirm that all AI-assisted output was reviewed and verified, all submitted work can be explained and modified by the team, and no Git history, test results, references, or contribution evidence was fabricated.
 
 CONTRIBUTION DECLARATION
 We confirm that the contribution matrix and repository history accurately represent the work of the team.
 
-Names and signatures or typed confirmations:
-Date:
+Names and signatures or typed confirmations:ABDEL RAHMAN SALIM ALTAMIMI Confirmed   DINA AKRAM MASHARQAH Confirmed  SARA MHMOUD ALAQAILEH Confirmed
+Date:26/11/2026
