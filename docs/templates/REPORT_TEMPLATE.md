@@ -7,7 +7,7 @@
 - Group number:
 - Student names and IDs:ABDEL RAHMAN SALIM ALTAMIMI 2333504 \ DINA AKRAM MASHARQAH 2439746 \ SARA MHMOUD ALAQAILEH 2338978
 - Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
-- Final commit hash:6b186cc077f9ec0d152980c1a77da38e5e71c339
+- Final commit hash:8acf522a52b86350547eecb596e308639a410f4c
 
 ## 1. System and Test Scope
 
