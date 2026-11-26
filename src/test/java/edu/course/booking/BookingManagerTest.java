@@ -318,6 +318,34 @@ class BookingManagerTest {
 
         verifyNoInteractions(notificationService);
     }
+    @Test
 
+    void rejectsBookingWhenTotalAmountOverflows() {
+
+
+
+        BookingRequest request =
+
+                new BookingRequest("C1", "E1", 2, Integer.MAX_VALUE);
+
+
+
+        when(eventRepository.isSoldOut("E1")).thenReturn(false);
+
+
+
+        assertThrows(IllegalArgumentException.class,
+
+                () -> bookingManager.book(request));
+
+
+
+        verifyNoInteractions(paymentGateway, notificationService);
+
+
+
+        verify(eventRepository, never()).saveBooking(any());
+
+    }
     }
 
