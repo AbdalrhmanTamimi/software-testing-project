@@ -11,12 +11,12 @@ TEAM MEMBERS
 
 REPOSITORY
 Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
-Final commit hash:02efb6af7fe8506f2c0c7262cafd6a5e8b803542
+Final commit hash:027d3f3c19d7d7888656b71cd35c0fb945f8e9f3
 Java version:OpenJDK 21.0.13 (Temurin)
 Maven version:3.9
 Build and test command: mvn clean test
 Test execution result: [PASS]
-Number of tests executed:20
+Number of tests executed:21
 
 AI USE DECLARATION
 Select one:
