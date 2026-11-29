@@ -4,7 +4,7 @@ Complete this log only for material AI assistance that influenced assessed code,
 
 | Date | Tool | Purpose and prompt summary | Files or sections affected | How the output was checked | Decision |
 |---|---|---|---|---|---|
-|26\11\2026  |ChatGpt  |Assistance with understanding TDD, designing test cases, input space modeling, pair-wise testing, and report documentation.  |BookingManagerTest.java, TDD Evidence, Input Space Model, Pair-Wise Test Set, and project report.  |The team reviewed the suggestions, compared them with the project requirements, and checked the related tests and expected results.|Modified|
+|26\11\2026  |ChatGpt  |Assistance with understanding TDD, designing test cases, input space modeling, pair-wise testing, and report documentation.  |BookingManagerTest.java, TDD Evidence.  |The team reviewed the suggestions, compared them with the project requirements, and checked the related tests and expected results.|Modified|
 
 
 ## Student responsibility
