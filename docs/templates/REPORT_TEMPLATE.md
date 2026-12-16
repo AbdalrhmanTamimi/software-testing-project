@@ -3,11 +3,11 @@
 ## Cover Information
 
 - Course:Software Testing
-- Milestone:1
+- Milestone:2
 - Group number:
 - Student names and IDs:ABDEL RAHMAN SALIM ALTAMIMI 2333504 \ DINA AKRAM MASHARQAH 2439746 \ SARA MHMOUD ALAQAILEH 2338978
 - Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
-- Final commit hash:618739eaf4e779c5e834f07fd5c4ed85047c3172
+- Final commit hash:6b961485f64525b1f7ba51d5b4e1d4e724c31a23
 
 ## 1. System and Test Scope
 

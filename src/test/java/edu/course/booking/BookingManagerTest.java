@@ -45,7 +45,9 @@ class BookingManagerTest {
 
                 notificationService,
 
-                eventRepository
+                eventRepository,
+
+                new DiscountCalculator()
 
         );
 
@@ -61,7 +63,7 @@ class BookingManagerTest {
 
         when(eventRepository.isSoldOut("E1")).thenReturn(false);
 
-        when(paymentGateway.processPayment(5000))
+        when(paymentGateway.processPayment(4750))
 
                 .thenReturn("TX123");
 
@@ -74,7 +76,7 @@ class BookingManagerTest {
 
         verify(eventRepository, times(1)).isSoldOut("E1");
 
-        verify(paymentGateway, times(1)).processPayment(5000);
+        verify(paymentGateway, times(1)).processPayment(4750);
 
         verify(eventRepository, times(1)).saveBooking(any(Booking.class));
 
@@ -114,7 +116,7 @@ class BookingManagerTest {
 
         when(eventRepository.isSoldOut("E1")).thenReturn(false);
 
-        when(paymentGateway.processPayment(5000))
+        when(paymentGateway.processPayment(4750))
 
                 .thenThrow(new PaymentFailedException("Payment declined"));
 
@@ -122,7 +124,7 @@ class BookingManagerTest {
 
                 () -> bookingManager.book(request));
 
-        verify(paymentGateway).processPayment(5000);
+        verify(paymentGateway).processPayment(4750);
 
         verify(eventRepository, never()).saveBooking(any());
 
@@ -273,7 +275,7 @@ class BookingManagerTest {
 
         when(eventRepository.isSoldOut("E1")).thenReturn(false);
 
-        when(paymentGateway.processPayment(5000))
+        when(paymentGateway.processPayment(4750))
 
                 .thenReturn("TX123");
 
@@ -293,7 +295,7 @@ class BookingManagerTest {
 
         assertEquals(2, savedBooking.getTicketQuantity());
 
-        assertEquals(5000, savedBooking.getTotalAmountInCents());
+        assertEquals(4750, savedBooking.getTotalAmountInCents());
 
         assertEquals("TX123", savedBooking.getTransactionId());
 
@@ -308,7 +310,7 @@ class BookingManagerTest {
 
         when(eventRepository.isSoldOut("E1")).thenReturn(false);
 
-        when(paymentGateway.processPayment(5000)).thenReturn(null);
+        when(paymentGateway.processPayment(4750)).thenReturn(null);
 
         assertThrows(PaymentFailedException.class,
 

@@ -1,6 +1,8 @@
 package edu.course.booking;
 
+
 public class BookingManager {
+
 
     private final IPaymentGateway paymentGateway;
 
@@ -8,13 +10,19 @@ public class BookingManager {
 
     private final IEventRepository eventRepository;
 
+    private final DiscountCalculator discountCalculator;
+
+
     public BookingManager(
 
             IPaymentGateway paymentGateway,
 
             INotificationService notificationService,
 
-            IEventRepository eventRepository) {
+            IEventRepository eventRepository,
+
+            DiscountCalculator discountCalculator) {
+
 
         this.paymentGateway = paymentGateway;
 
@@ -22,11 +30,13 @@ public class BookingManager {
 
         this.eventRepository = eventRepository;
 
+        this.discountCalculator = discountCalculator;
+
     }
 
     public BookingResult book(BookingRequest request) {
 
-        // Validate request
+// Validate request
 
         if (request == null ||
 
@@ -44,11 +54,12 @@ public class BookingManager {
 
                 request.getPricePerTicketInCents() <= 0) {
 
+
             throw new IllegalArgumentException("Invalid booking request");
 
         }
 
-        // Check availability
+// Check availability
 
         if (eventRepository.isSoldOut(request.getEventId())) {
 
@@ -56,14 +67,13 @@ public class BookingManager {
 
         }
 
-        // Calculate total amount
+// Calculate subtotal
 
-        int totalAmount;
-
+        int subtotalInCents;
 
         try {
 
-            totalAmount = Math.multiplyExact(
+            subtotalInCents = Math.multiplyExact(
 
                     request.getTicketQuantity(),
 
@@ -77,18 +87,44 @@ public class BookingManager {
 
         }
 
+// Calculate discount percentage
 
-        // Process payment
+        int discountPercentage = discountCalculator.calculateDiscount(
+
+                request.getCustomerType(),
+
+                request.getTotalOrdersInLastYear(),
+
+                request.isSubscribedToNewsletter()
+
+        );
+
+// Calculate discount amount
+
+        int discountInCents = (int) (
+
+                ((long) subtotalInCents * discountPercentage) / 100
+
+        );
+
+// Calculate final amount
+
+        int finalAmountInCents = subtotalInCents - discountInCents;
+
+// Process payment using final amount
 
         String transactionId =
 
-                paymentGateway.processPayment( totalAmount);
+                paymentGateway.processPayment(finalAmountInCents);
+
 
         if (transactionId == null || transactionId.isBlank()) {
 
             throw new PaymentFailedException("Payment failed");
 
         }
+
+// Create booking
 
         Booking booking = new Booking(
 
@@ -98,7 +134,7 @@ public class BookingManager {
 
                 request.getTicketQuantity(),
 
-                totalAmount,
+                finalAmountInCents,
 
                 transactionId
 
@@ -106,6 +142,7 @@ public class BookingManager {
 
         eventRepository.saveBooking(booking);
 
+// Send confirmation
 
         notificationService.sendConfirmation(booking);
 

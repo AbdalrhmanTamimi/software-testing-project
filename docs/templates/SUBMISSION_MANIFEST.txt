@@ -1,7 +1,7 @@
 SOFTWARE TESTING PROJECT SUBMISSION MANIFEST
 
 Course: Software Testing (2010031410)
-Milestone: [1]
+Milestone: [2]
 Group number:
 
 TEAM MEMBERS
@@ -11,7 +11,7 @@ TEAM MEMBERS
 
 REPOSITORY
 Repository URL:https://github.com/AbdalrhmanTamimi/software-testing-project
-Final commit hash:618739eaf4e779c5e834f07fd5c4ed85047c3172
+Final commit hash:6b961485f64525b1f7ba51d5b4e1d4e724c31a23
 Java version:OpenJDK 21.0.13 (Temurin)
 Maven version:3.9
 Build and test command: mvn clean test
