@@ -349,5 +349,13 @@ class BookingManagerTest {
         verify(eventRepository, never()).saveBooking(any());
 
     }
+    @Test
+    void rejectsNullCustomerTypeBeforeUsingDependencies() {
+        BookingRequest request =
+                new BookingRequest("C1", "E1", 2, 2500, null, 0, false);
+        assertThrows(IllegalArgumentException.class,
+                () -> bookingManager.book(request));
+        verifyNoInteractions(paymentGateway, notificationService, eventRepository);
+    }
     }
 
