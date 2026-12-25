@@ -58,6 +58,11 @@ public class BookingManager {
             throw new IllegalArgumentException("Invalid booking request");
 
         }
+        int discountPercentage = discountCalculator.calculateDiscount(
+                request.getCustomerType(),
+                request.getTotalOrdersInLastYear(),
+                request.isSubscribedToNewsletter()
+        );
 
 // Check availability
 
@@ -89,7 +94,7 @@ public class BookingManager {
 
 // Calculate discount percentage
 
-        int discountPercentage = discountCalculator.calculateDiscount(
+        discountPercentage = discountCalculator.calculateDiscount(
 
                 request.getCustomerType(),
 
