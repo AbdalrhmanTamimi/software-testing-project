@@ -21,7 +21,7 @@ Number of tests executed:36
 AI USE DECLARATION
 Select one:
 [ ] No generative AI or coding assistant materially influenced assessed work.
-[✓] Generative AI or coding assistants materially influenced assessed work, and the AI Use Log is included in the report appendix.
+[✓] Generative AI or coding assistants materially influenced assessed work, and the AI Use Log is submitted as a separate file (ai-use-log.pdf).
 
 We confirm that all AI-assisted output was reviewed and verified, all submitted work can be explained and modified by the team, and no Git history, test results, references, or contribution evidence was fabricated.
 
