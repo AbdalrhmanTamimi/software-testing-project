@@ -362,5 +362,14 @@ class BookingManagerTest {
         assertThrows(NullPointerException.class, () -> new BookingManager(
                 paymentGateway, notificationService, eventRepository, null));
     }
+    @ParameterizedTest
+    @ValueSource(ints = {1, 5})
+    void acceptsBoundaryTicketQuantities(int quantity) {
+        when(eventRepository.isSoldOut("E1")).thenReturn(true);
+
+        bookingManager.book(new BookingRequest("C1", "E1", quantity, 2500));
+
+        verify(eventRepository).isSoldOut("E1");
+    }
     }
 
