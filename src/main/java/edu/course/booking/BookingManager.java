@@ -12,6 +12,12 @@ public class BookingManager {
             INotificationService notificationService,
             IEventRepository eventRepository,
             DiscountCalculator discountCalculator) {
+        if (paymentGateway == null
+                || notificationService == null
+                || eventRepository == null
+                || discountCalculator == null) {
+            throw new NullPointerException("Dependencies must not be null");
+        }
 
         this.paymentGateway = paymentGateway;
         this.notificationService = notificationService;
