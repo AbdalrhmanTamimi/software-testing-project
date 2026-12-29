@@ -16,7 +16,7 @@ Java version:OpenJDK 21.0.13 (Temurin)
 Maven version:3.9
 Build and test command: mvn clean test
 Test execution result: [PASS]
-Number of tests executed:32
+Number of tests executed:36
 
 AI USE DECLARATION
 Select one:
