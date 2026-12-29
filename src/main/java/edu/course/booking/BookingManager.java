@@ -1,4 +1,5 @@
 package edu.course.booking;
+import java.util.Objects;
 
 public class BookingManager {
 
@@ -12,17 +13,11 @@ public class BookingManager {
             INotificationService notificationService,
             IEventRepository eventRepository,
             DiscountCalculator discountCalculator) {
-        if (paymentGateway == null
-                || notificationService == null
-                || eventRepository == null
-                || discountCalculator == null) {
-            throw new NullPointerException("Dependencies must not be null");
-        }
 
-        this.paymentGateway = paymentGateway;
-        this.notificationService = notificationService;
-        this.eventRepository = eventRepository;
-        this.discountCalculator = discountCalculator;
+        this.paymentGateway = Objects.requireNonNull(paymentGateway);
+        this.notificationService = Objects.requireNonNull(notificationService);
+        this.eventRepository = Objects.requireNonNull(eventRepository);
+        this.discountCalculator = Objects.requireNonNull(discountCalculator);
     }
 
     public BookingResult book(BookingRequest request) {
