@@ -349,5 +349,18 @@ class BookingManagerTest {
                 () -> bookingManager.book(request));
         verifyNoInteractions(paymentGateway, notificationService, eventRepository);
     }
+    @Test
+    void constructorRejectsNullDependencies() {
+        DiscountCalculator calculator = new DiscountCalculator();
+
+        assertThrows(NullPointerException.class, () -> new BookingManager(
+                null, notificationService, eventRepository, calculator));
+        assertThrows(NullPointerException.class, () -> new BookingManager(
+                paymentGateway, null, eventRepository, calculator));
+        assertThrows(NullPointerException.class, () -> new BookingManager(
+                paymentGateway, notificationService, null, calculator));
+        assertThrows(NullPointerException.class, () -> new BookingManager(
+                paymentGateway, notificationService, eventRepository, null));
+    }
     }
 
