@@ -134,8 +134,15 @@ class DiscountCalculatorTest {
 
         );
 
+
         assertEquals(15, actualDiscount);
 
     }
+@Test
+    void loyaltyBonusStartsAtTenOrders() {
+        DiscountCalculator calculator = new DiscountCalculator();
 
+        assertEquals(8, calculator.calculateDiscount(CustomerType.REGULAR, 9, false));
+        assertEquals(13, calculator.calculateDiscount(CustomerType.REGULAR, 10, false));
+    }
 }
