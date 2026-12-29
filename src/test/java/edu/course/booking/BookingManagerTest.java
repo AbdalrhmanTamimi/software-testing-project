@@ -111,25 +111,19 @@ class BookingManagerTest {
     void failedPayment() {
 
         BookingRequest request =
-
                 new BookingRequest("C1", "E1", 2, 2500);
 
         when(eventRepository.isSoldOut("E1")).thenReturn(false);
-
         when(paymentGateway.processPayment(4750))
-
                 .thenThrow(new PaymentFailedException("Payment declined"));
 
         assertThrows(PaymentFailedException.class,
-
                 () -> bookingManager.book(request));
 
+        verify(eventRepository).isSoldOut("E1");
         verify(paymentGateway).processPayment(4750);
-
         verify(eventRepository, never()).saveBooking(any());
-
         verifyNoInteractions(notificationService);
-
     }
 
     @Test
@@ -305,19 +299,17 @@ class BookingManagerTest {
     void paymentReturnsNullTransactionId() {
 
         BookingRequest request =
-
                 new BookingRequest("C1", "E1", 2, 2500);
 
         when(eventRepository.isSoldOut("E1")).thenReturn(false);
-
         when(paymentGateway.processPayment(4750)).thenReturn(null);
 
         assertThrows(PaymentFailedException.class,
-
                 () -> bookingManager.book(request));
 
+        verify(eventRepository).isSoldOut("E1");
+        verify(paymentGateway).processPayment(4750);
         verify(eventRepository, never()).saveBooking(any());
-
         verifyNoInteractions(notificationService);
     }
     @Test
